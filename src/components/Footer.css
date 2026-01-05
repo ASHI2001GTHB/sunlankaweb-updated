@@ -1,0 +1,665 @@
+/* ==================== */
+/* FOOTER STYLES        */
+/* ==================== */
+
+/* Main footer container */
+/* .footer {
+  width: 100%;
+  margin-top: auto;
+  position: relative;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+} */
+
+/* Business card style container */
+.footer-container {
+  max-width: 98%;
+  margin: 0 auto;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  position: relative;
+  overflow: hidden;
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 20px;
+  background-color: white;
+  border-radius: 12px;
+}
+
+/* ==================== */
+/* COMPANY NAME SECTION */
+/* ==================== */
+
+/* Company name section at the top */
+.contact-info {
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+.name-section {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.name {
+  font-size: 32px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 5px;
+  letter-spacing: 1px;
+  line-height: 1.2;
+}
+
+.surname {
+  color: #f3c623; /* Yellow color for surname */
+}
+
+/* ==================== */
+/* CONTAINER WITH THREE ROWS */
+/* ==================== */
+
+/* Container with three rows - becomes columns on mobile */
+.footer-row {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+/* ==================== */
+/* LEFT ROW SECTION - PROFILE PHOTO AREA */
+/* ==================== */
+
+/* ==================== */
+/* LEFT SECTION - PHOTO */
+/* ==================== */
+
+.footer-left {
+  flex: 0 0 200px; /* Fixed width for photo section */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 20px;
+  background-color: white;
+}
+
+.profile-photo-container {
+  position: relative;
+}
+
+.photo-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #6c757d;
+  text-align: center;
+}
+
+.camera-icon {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 8px;
+  color: #6c757d;
+}
+
+.photo-text {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  color: #6c757d;
+  text-transform: uppercase;
+}
+
+/* ==================== */
+/* CENTER ROW SECTION - CONTACT DETAILS & QUICK LINKS (Two Columns) */
+/* ==================== */
+
+/* UPDATED .footer-center: two-column layout */
+.footer-center {
+  flex: 1;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+  background-color: white;
+}
+
+/* Ensure both child columns take equal space */
+.footer-center .contact-details,
+.footer-center .link-details {
+  flex: 1;
+  min-width: 240px;
+}
+
+/* Contact details container */
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+  color: #495057;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 14px;
+  color: #495057;
+  transition: color 0.3s ease;
+}
+
+.contact-item:hover {
+  color: #f3c623;
+}
+
+.contact-icon {
+  font-size: 16px;
+  width: 20px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: #f3c623;
+}
+
+.contact-text {
+  line-height: 1.5;
+  color: #4d4d4d;
+  font-weight: 500;
+}
+
+.contact-text a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Special styling for address item */
+.contact-item.address .contact-text {
+  line-height: 1.4;
+}
+
+/* Quick Links styles */
+.link-details {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.link-item {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.link-link {
+  display: flex;
+  align-items: center;
+  color: #000000; /* Adjust based on footer background */
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.link-link:hover {
+  color: #dbac00;
+}
+
+.link-icon {
+  margin-right: 8px;
+  font-size: 18px;
+}
+
+/* ==================== */
+/* BRAND SECTION WITH SOCIAL MEDIA ICONS */
+/* ==================== */
+
+/* Brand section with social media icons after row container */
+.brand-section {
+  text-align: center;
+  position: relative;
+  margin-top: 20px;
+  padding: 20px 0;
+}
+
+/* Social media icons styling */
+.wrapper {
+  display: inline-flex;
+  list-style: none;
+  height: auto;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  margin-bottom: 1%;
+  font-family: "Poppins", sans-serif;
+  justify-content: center;
+  gap: 15px;
+}
+
+.wrapper .icon {
+  position: relative;
+  background: #fff;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .icon:hover {
+  transform: translateY(-5px);
+}
+
+.wrapper .tooltip {
+  position: absolute;
+  top: 0;
+  font-size: 14px;
+  background: #fff;
+  color: #fff;
+  padding: 5px 8px;
+  border-radius: 5px;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .tooltip::before {
+  position: absolute;
+  content: "";
+  height: 8px;
+  width: 8px;
+  background: #fff;
+  bottom: -3px;
+  left: 50%;
+  transform: translate(-50%) rotate(45deg);
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .icon:hover .tooltip {
+  top: -45px;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.wrapper .icon:hover span,
+.wrapper .icon:hover .tooltip {
+  text-shadow: 0px -1px 0px rgba(0, 0, 0, 0.1);
+}
+
+/* Social media specific hover colors */
+.wrapper .facebook:hover,
+.wrapper .facebook:hover .tooltip,
+.wrapper .facebook:hover .tooltip::before {
+  background: #1877f2;
+  color: #fff;
+}
+
+/* WhatsApp hover color */
+.wrapper .whatsapp:hover,
+.wrapper .whatsapp:hover .tooltip,
+.wrapper .whatsapp:hover .tooltip::before {
+  background: #00720a;
+  color: #fff;
+}
+
+.wrapper .instagram:hover,
+.wrapper .instagram:hover .tooltip,
+.wrapper .instagram:hover .tooltip::before {
+  background: #be082a;
+  color: #fff;
+}
+
+.wrapper .location:hover,
+.wrapper .location:hover .tooltip,
+.wrapper .location:hover .tooltip::before {
+  background: #ffd342;
+  color: #fff;
+}
+
+
+/* ==================== */
+/* FOOTER CURVE SECTION */
+/* ==================== */
+
+/* Footer curve with copyright and admin login */
+ .footer-curve {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 40px;
+  overflow: hidden;
+  z-index: 1;
+  background-color: #f3c623;
+  color: #000;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  
+  border-radius: 0 0 12px 12px;
+} 
+.footer-curve p{
+  margin: auto;
+  text-align: center;
+}
+.admin-login-btn {
+  color: #000;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.admin-login-btn:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+  transform: translateY(-1px);
+}
+
+/* ==================== */
+/* RESPONSIVE DESIGN    */
+/* ==================== */
+
+/* Tablet styles (768px and below) */
+@media (max-width: 768px) {
+  .footer-container {
+    margin: 20px 15px 15px;
+    min-height: auto;
+    padding: 20px 15px 50px;
+  }
+
+  /* Company name section responsive */
+  .name {
+    font-size: 28px;
+  }
+
+  /* Row container becomes column container on mobile */
+  .footer-row {
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+  }
+
+  /* Left section (profile photo) adjustments */
+  .footer-left {
+    flex: none;
+    width: 100%;
+    max-width: 250px;
+    padding: 15px;
+    order: 1;
+  }
+
+  .profile-photo-container {
+    max-width: 200px;
+  }
+
+  /* Center section becomes a single column on mobile */
+  .footer-center {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    width: 100%;
+    padding: 15px;
+    order: 2;
+  }
+
+  .footer-center .contact-details,
+  .footer-center .link-details {
+    align-items: center;
+    text-align: center;
+  }
+
+  /* Right section (Google Maps) adjustments */
+  .footer-right {
+    flex: none;
+    width: 100%;
+    max-width: 350px;
+    padding: 15px;
+    order: 3;
+  }
+
+  .footer-right iframe {
+    width: 100%;
+    height: 180px;
+  }
+
+  /* Social media icons responsive */
+  .wrapper {
+    gap: 12px;
+  }
+
+  .wrapper .icon {
+    width: 45px;
+    height: 45px;
+    font-size: 16px;
+  }
+
+  /* Footer curve responsive */
+  .footer-curve {
+    height: 35px;
+    font-size: 13px;
+    padding: 0 20px;
+    flex-direction: column;
+    gap: 5px;
+    text-align: center;
+  }
+}
+
+/* Mobile styles (480px and below) */
+@media (max-width: 480px) {
+  .footer-container {
+    margin: 15px 10px 10px;
+    border-radius: 8px;
+    padding: 15px 10px 45px;
+  }
+
+  /* Company name section mobile */
+  .name {
+    font-size: 24px;
+    line-height: 1.3;
+  }
+
+  /* Row container mobile adjustments */
+  .footer-row {
+    gap: 20px;
+  }
+
+  /* Left section mobile */
+  .footer-left {
+    padding: 10px;
+    max-width: 200px;
+  }
+
+  .profile-photo-container {
+    max-width: 150px;
+  }
+
+  /* Center section single column layout for mobile */
+  .footer-center {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    padding: 10px;
+  }
+
+  .footer-center .contact-details,
+  .footer-center .link-details {
+    align-items: center;
+    text-align: center;
+  }
+
+  .contact-item {
+    font-size: 12px;
+    gap: 10px;
+  }
+
+  .contact-icon {
+    font-size: 14px;
+    width: 18px;
+  }
+
+  /* Right section mobile */
+  .footer-right {
+    padding: 10px;
+    max-width: 300px;
+  }
+
+  .footer-right iframe {
+    height: 150px;
+  }
+
+  /* Social media mobile */
+  .wrapper {
+    gap: 10px;
+  }
+
+  .wrapper .icon {
+    width: 40px;
+    height: 40px;
+    font-size: 14px;
+  }
+
+  /* Footer curve mobile */
+  .footer-curve {
+    height: 50px;
+    font-size: 12px;
+    padding: 5px 15px;
+  }
+
+  .admin-login-btn {
+    font-size: 12px;
+    padding: 3px 8px;
+  }
+}
+
+/* Extra small devices (360px and below) */
+@media (max-width: 360px) {
+  .footer-container {
+    margin: 10px 5px 5px;
+    padding: 10px 5px 45px;
+  }
+
+  .name {
+    font-size: 20px;
+  }
+
+  .footer-row {
+    gap: 15px;
+  }
+
+  .contact-item {
+    font-size: 11px;
+  }
+
+  .footer-right iframe {
+    height: 120px;
+  }
+
+  .wrapper .icon {
+    width: 35px;
+    height: 35px;
+    font-size: 12px;
+  }
+}
+
+/* ==================== */
+/* HOVER EFFECTS        */
+/* ==================== */
+
+.footer-container {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.footer-container:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* ==================== */
+/* ACCESSIBILITY        */
+/* ==================== */
+
+/* Focus styles for keyboard navigation */
+.admin-login-btn:focus {
+  outline: 2px solid #2c3e50;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .footer-container {
+    border: 2px solid #000;
+  }
+
+  .name {
+    color: #000;
+  }
+
+  .surname {
+    color: #000;
+    text-decoration: underline;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .footer-container,
+  .profile-photo,
+  .footer-right iframe,
+  .wrapper .icon,
+  .admin-login-btn {
+    transition: none;
+  }
+
+  .footer-container:hover,
+  .profile-photo:hover,
+  .footer-right iframe:hover,
+  .wrapper .icon:hover {
+    transform: none;
+  }
+}
+
+/* Print styles */
+@media print {
+  .footer {
+    background-color: white !important;
+    box-shadow: none !important;
+  }
+
+  .footer-container {
+    box-shadow: none !important;
+    border: 1px solid #000;
+  }
+
+  /* .footer-curve {
+    background-color: white !important;
+    color: black !important;
+    border-top: 1px solid #000;
+  } */
+
+  .admin-login-btn {
+    color: black !important;
+  }
+
+  /* Hide interactive elements in print */
+  .wrapper,
+  .admin-login-btn {
+    display: none;
+  }
+}

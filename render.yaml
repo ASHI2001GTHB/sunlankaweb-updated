@@ -1,0 +1,36 @@
+services:
+  # Frontend static site (with admin panel and newsfeed)
+  - type: web
+    name: sunlanka-frontend
+    env: static
+    buildCommand: npm run build
+    staticPublishPath: ./build
+    routes:
+      - type: rewrite
+        source: /admin-login
+        destination: /index.html
+      - type: rewrite
+        source: /admin-panel
+        destination: /index.html
+      - type: rewrite
+        source: /newsfeed
+        destination: /index.html
+      - type: rewrite
+        source: /aboutus
+        destination: /index.html
+      - type: rewrite
+        source: /contactus
+        destination: /index.html
+      - type: rewrite
+        source: /academic
+        destination: /index.html
+      - type: rewrite
+        source: /interview
+        destination: /index.html
+      - type: rewrite
+        source: /uploads/*
+        destination: /index.html
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    autoDeploy: true

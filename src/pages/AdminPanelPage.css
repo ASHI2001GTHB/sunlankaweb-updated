@@ -1,0 +1,62 @@
+/* AdminPanel.css - improved login styling */
+
+.login-container {
+  max-width: 400px;
+  margin: 80px auto;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  padding: 40px 30px;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  border-top: 5px solid #FF9900;
+}
+
+.login-container h2 {
+  margin-bottom: 30px;
+  color: #264653;
+  font-size: 28px;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+.login-container input:focus {
+  border-color: #FF9900;
+  outline: none;
+}
+
+.login-container button {
+  width: 100%;
+  background-color: #FF9900;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 15px;
+}
+
+.login-container button:hover {
+  background-color: black;
+}
+
+@media (max-width: 768px) {
+  .login-container {
+    margin: 40px 20px;
+    padding: 30px 20px;
+  }
+
+  .login-container h2 {
+    font-size: 24px;
+  }
+}

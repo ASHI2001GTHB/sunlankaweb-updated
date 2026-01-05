@@ -1,0 +1,94 @@
+.mock-interview-container {
+  text-align: center;
+  padding: 40px;
+  max-width: 600px;
+  margin: auto;
+  background: #f9f9ff;
+  border-radius: 16px;
+  box-shadow: 0 0 12px #ccc;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px 24px;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.feedback {
+  margin-top: 20px;
+  white-space: pre-wrap;
+  font-size: 16px;
+  color: #333;
+}
+
+.mic-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  margin-top: 40px;
+}
+
+.mic-circle {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #0d1117, #1e2b4f);
+  box-shadow: 0 0 25px rgba(0, 195, 255, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: 0.3s ease;
+  z-index: 1;
+}
+
+.mic-icon {
+  width: 48px;
+  height: 48px;
+  filter: drop-shadow(0 0 2px white);
+}
+
+.click-text {
+  margin-top: 14px;
+  font-size: 16px;
+  color: #333;
+}
+
+/* Glowing effect when listening */
+.mic-circle.listening::before {
+  content: '';
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 195, 255, 0.3), transparent 70%);
+  animation: pulse-glow 2s infinite ease-in-out;
+  z-index: 0;
+}
+
+@keyframes pulse-glow {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.9);
+    opacity: 0.6;
+  }
+}

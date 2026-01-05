@@ -1,0 +1,12 @@
+# Handle client-side routing
+/admin-login    /index.html   200
+/admin-panel    /index.html   200
+/admin/*        /index.html   200
+/newsfeed       /index.html   200
+/aboutus        /index.html   200
+/contactus      /index.html   200
+/academic       /index.html   200
+/interview      /index.html   200
+
+# Catch all other routes
+/*              /index.html   200

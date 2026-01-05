@@ -1,0 +1,26 @@
+.app {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  body {
+    margin: 10px;
+    padding: 10px;
+    font-family: sans-serif;
+    background-image: url('/src/components/main_images/a2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  
+  } 
+  
+  footer {
+    margin-top: auto; /* Ensure footer stays at the bottom */
+  }
+  
+  h2 {
+    text-align: center;
+    margin-top: 20px;
+  }
+  
